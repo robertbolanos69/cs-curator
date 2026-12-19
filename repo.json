@@ -1,0 +1,8 @@
+{
+  "name": "Curator",
+  "description": "Curated Netflix-style home shelves for Cloudstream.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/robertbolanos69/cs-curator/main/plugins.json"
+  ]
+}
