@@ -3,11 +3,19 @@
     "internalName": "CuratorProvider",
     "name": "Curator",
     "url": "https://raw.githubusercontent.com/robertbolanos69/cs-curator/main/CuratorProvider.cs3",
-    "version": 1,
+    "version": 2,
     "apiVersion": 1,
     "status": 1,
-    "tvTypes": ["Movie", "TvSeries", "Cartoon", "Anime", "NSFW"],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Cartoon",
+      "Anime",
+      "NSFW"
+    ],
     "description": "Curated Netflix-style home shelves (Movies, Shows, Cartoons, Anime; adult hidden behind the NSFW switch).",
-    "authors": ["Robert"]
+    "authors": [
+      "Robert"
+    ]
   }
 ]
